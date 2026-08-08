@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.task {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.task h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.dark {
+  color: #222;
+  background: #ddd;
+  padding: 10px;
+  display: inline-block;
+  border-radius: 5px;
+}
+
+.light {
+  color: #555;
+  background: #fff3cd;
+  padding: 10px;
+  display: inline-block;
+  border-radius: 5px;
+}
+
+.user {
+  color: blue;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.loading {
+  color: orange;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.paragraph {
+  margin-top: 15px;
+  padding: 15px;
+  background: #e8f4ff;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
